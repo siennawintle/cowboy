@@ -1,0 +1,8 @@
+{
+  "name": "cowboy-whip",
+  "version": "0.1.0",
+  "description": "A stick-figure cowboy who cracks his whip (and worse) when Claude takes a while",
+  "author": { "name": "siennawintle" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

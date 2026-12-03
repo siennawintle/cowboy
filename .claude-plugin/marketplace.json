@@ -1,0 +1,5 @@
+{
+  "name": "cowboy",
+  "owner": { "name": "siennawintle" },
+  "plugins": [{ "name": "cowboy-whip", "source": "./" }]
+}
